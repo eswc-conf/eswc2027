@@ -13,7 +13,7 @@ The deadline to commit your paper for resubmission is **December 10, 2026**.
 **Important:** This is a prerequisite for your paper to be considered a *resubmission*. 
 
 ## Paper Submission
-The full paper should then be submitted in the regular ESWC 2027 deadline, together with a cover letter detailing the changes you have performed in the paper. 
+The full paper should then be submitted in the regular ESWC 2027 deadline, together with a cover letter detailing the changes you have performed in the paper. This cover letter can be included as an appendix in the resubmitted paper, where this appendix is not counted towards the page limit.
 
 
 ## Paper Review 
