@@ -2,11 +2,7 @@
 title: "ISWC 2026 Resubmission"
 ---
 
-Following the decision that the Semantic Web Science Association (SWSA) is now overseeing the European Semantic Web Conference (ESWC) series, we are introducing a new *Resubmission Model*. 
-
-Authors of rejected papers in the **Research Track of ISWC 2026** can opt-in to re-submit an improved version of their paper to be considered at the ESWC 2027 conference, to be held in Limassol (Cyprus) in May 2027.
-
-A so-called *Resubmission Paper* is now set up, following the same schedule proposed for the regular **Main Tracks at ESWC 2027**. New this year, resubmissions are permitted for the Research, Resources and In-Use track as soon as the paper is not changing track when being resubmitted.
+Authors of rejected papers in any of the main tracks of ISWC 2026 (i.e., research track, resources track, in-use track) can opt-in to re-submit an improved version of their paper to be considered at the ESWC 2027 conference, to be held in Limassol (Cyprus) in May 2027. Notice that such a resubmission is possible only if you are submitting to the same track again; i.e., a paper that was rejected from, say, the research track of ISWC 2026 can be submitted as a resubmission only to the research track of ESWC 2027. If you want to submit such a paper now to, say, the resources track of ESWC 2027, you cannot do this as a resubmission (but as a regular new submission).
 
 ## Paper Commitment 
 If you opt-in for this process, you will need to commit your paper. The process is very simple, you just need to provide the title, abstract, authors, and ISWC paper ID on [EasyChair](https://easychair.org/conferences/?conf=eswc2027), to tick the box that the paper is a resubmission and to enter your ISWC 2026 EasyChair ID.
