@@ -9,7 +9,7 @@ All deadlines are **23:59 Anywhere on Earth (UTC-12)**.
 | [Research Track](calls/papers-research-track/) | December 10, 2026 (abstract)<br>December 17, 2026 (full paper) | February 19, 2027 |
 | [Resources Track](calls/papers-resource-track/) | December 10, 2026 (abstract)<br>December 17, 2026 (full paper) | February 19, 2027 |
 | [In-Use Track](calls/papers-in-use-track/) | December 10, 2026 (abstract)<br>December 17, 2026 (full paper) | February 19, 2027 |
-| [ISWC 2026 Resubmissions](calls/iswc/) | December 17, 2026 (paper commitment: to be announced) | February 19, 2027 |
+| [ISWC 2026 Resubmissions](calls/iswc/) | December 10, 2026 (abstract)<br>December 17, 2026 (full paper) | February 19, 2027 |
 | [Workshop Proposals](calls/workshops/) | December 17, 2026 | January 7, 2027 |
 | [Tutorial Proposals](calls/tutorials/) | January 14, 2027 | February 11, 2027 |
 | [Ph.D. Symposium](calls/phd-symposium/) | February 11, 2027 | March 11, 2027 |
@@ -66,7 +66,7 @@ All deadlines are **23:59 Anywhere on Earth (UTC-12)**.
 
 | Deadline | Date |
 |----------|------|
-| Paper Commitment | to be announced |
+| Abstract Submission | December 10, 2026 |
 | Full Paper Submission | December 17, 2026 |
 | Notification to Authors | February 19, 2027 |
 
