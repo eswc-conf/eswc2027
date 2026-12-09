@@ -109,7 +109,7 @@ Reviewers will be asked to review the supplemental material statement in order t
 
 Reviewers are not obliged to review the content of the supplemental material in detail; for this reason, it is important that the paper be self-contained. However, reviewers should be able to access the supplemental material during the review process and are welcome to make comments about the material. This means that authors must provide reviewers access to the supplemental material from the original submission. This supplemental material should not reveal the identity of the authors.
 
-There are multiple ways in which supplemental material can be made available anonymously, including uploading the material to EasyChair (up to 100MB), using anonymous Github accounts, [suppressing author details from Figshare or Zenodo repositories until after review](https://ineed.coffee/post/how-to-disclose-data-for-double-blind-review-and-make-it-archived-open-data-upon-acceptance), etc.
+There are multiple ways in which supplemental material can be made available anonymously, including uploading the material to EasyChair (up to 100MB), using anonymous Github accounts, [suppressing author details from Figshare or Zenodo repositories until after review](https://github.com/dgraziotin/disclose-data-dbr-first-then-opendata), etc.
 
 ## Acknowledgements
 
