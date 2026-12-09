@@ -1,11 +1,9 @@
 {{/*
 - .url: the url to share (default: .Permalink)
-- .title: optional, title of the page (for LinkedIn)
 - .show: array of platforms to show (subset of ["facebook", "linkedin"])
 */}}
 
 {{ $url := .url | default .Permalink }}
-{{ $title := .title | default .Title }}
 {{ $show := .show | default (slice "facebook" "linkedin") }}
 
 <div class="social-share" style="display: flex; gap: 10px;">
@@ -22,7 +20,7 @@
 
     {{ if in $show "linkedin" }}
     <a
-            href="https://www.linkedin.com/shareArticle?mini=true&url={{ $url | urlquery }}&title={{ $title | urlquery }}"
+            href="https://www.linkedin.com/sharing/share-offsite/?url={{ $url | urlquery }}"
             target="_blank"
             rel="noopener noreferrer"
             class="social-btn linkedin"
