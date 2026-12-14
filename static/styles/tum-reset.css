@@ -1,0 +1,108 @@
+/*
+ * tum-reset.css — base/reset layer vendored from
+ * https://www.tum.de/typo3conf/ext/in2template/Resources/Public/Css/Static/style-1.0.0.css,
+ * which this site previously loaded cross-site; tum.de drops TCP connections
+ * from many outside networks, so that stylesheet blocked first paint.
+ *
+ * Rules were extracted from the original via CSSOM in original cascade order:
+ * the order is a contract with the stylesheets that follow this one in <head>
+ * (custom.css, eswc.css, …) — do not reorder or dedupe.
+ *
+ * Diffing against upstream: the TUM component rules and the input
+ * checkbox/radio skin are omitted (unused on this site), and the
+ * a[target=_blank]/h1 a ::after icon stubs are omitted on purpose — their
+ * icons 404 here and custom.css styles .link--external itself. Do not re-add.
+ */
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td, article, aside, canvas, details, embed, figure, figcaption, footer, header, hgroup, menu, nav, output, ruby, section, summary, time, mark, audio, video { margin: 0px; padding: 0px; border: 0px; font: inherit; vertical-align: baseline; }
+article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section { display: block; }
+body { line-height: 1; }
+ol, ul { list-style: none; }
+blockquote, q { quotes: none; }
+blockquote::before, blockquote::after, q::before, q::after { content: none; }
+table { border-collapse: collapse; border-spacing: 0px; }
+html { background-color: rgb(230, 230, 230); box-sizing: border-box; height: 100.1%; }
+*, ::before, ::after { box-sizing: inherit; }
+body { background: rgb(255, 255, 255); color: rgb(51, 51, 51); font-family: Arial, sans-serif; font-size: 14px; position: relative; -webkit-font-smoothing: antialiased; }
+form { font-size: 13px; }
+form::before, form::after { display: table; content: " "; }
+form::after { clear: both; }
+label { cursor: pointer; }
+input, label, select, textarea { display: inline-block; }
+input, textarea { border: 1px solid rgb(179, 179, 179); font-size: inherit; }
+textarea { font-family: inherit; resize: vertical; }
+input[type="submit"] { background-color: rgb(48, 112, 179); border-width: medium; border-style: none; border-color: currentcolor; border-image: none; color: rgb(255, 255, 255); font-weight: bold; outline: none; padding: 5px 10px; width: auto; }
+input[type="submit"]:hover { background-color: rgb(72, 137, 206); }
+table { margin-bottom: 20px; width: 100%; }
+table td, table th { border-bottom: 1px solid rgb(230, 230, 230); line-height: 1.5em; padding: 5px 10px; text-align: left; }
+table td { font-size: 13px; vertical-align: top; }
+table th { border-bottom-width: 2px; font-size: 15px; font-weight: bold; line-height: 1.2em; }
+@media only screen and (max-width: 799px) {
+body { text-size-adjust: none; }
+}
+h1, h2, h3, h4, h5, h6 { line-height: 1.2em; margin-bottom: 20px; }
+h1, h2, h3, h4, h5 { color: rgb(76, 76, 76); }
+h1, h2, h3, h4 { font-weight: bold; }
+h2, h3, h4 { margin-top: 40px; }
+h3, h4, h5 { font-size: 16px; }
+h3, h4 { clear: both; }
+h5, h6 { margin-top: 20px; }
+h1 { font-size: 35px; }
+h2 { font-size: 20px; }
+h3 { border-bottom: 1px solid rgb(179, 179, 179); padding-bottom: 3px; text-transform: uppercase; }
+h4 { border-left: 3px solid rgb(179, 179, 179); padding-left: 10px; }
+h6 { color: rgb(115, 115, 115); font-size: 15px; font-style: italic; }
+p { line-height: 1.6em; margin-bottom: 1em; }
+ol, ul { line-height: 1.6em; list-style-position: outside; margin-bottom: 1em; margin-left: 1.1em; }
+ol ol, ol ul, ul ol, ul ul { margin-bottom: 0px; }
+ol { list-style-type: decimal; }
+ul { list-style-type: square; }
+a { border-bottom: 1px solid rgb(119, 119, 119); color: rgb(51, 51, 51); line-height: 1.6em; outline: none; padding-bottom: 1px; text-decoration: none; transition: 100ms linear; }
+a:hover { border-bottom-color: rgb(72, 137, 206); border-bottom-width: 3px; color: rgb(48, 112, 179); }
+a:active { background-color: rgb(48, 112, 179); color: rgb(255, 255, 255); }
+h1 a, h2 a, h3 a, h4 a, h5 a, h6 a { border-bottom-width: medium; border-bottom-style: none; border-bottom-color: currentcolor; line-height: inherit; padding-bottom: 0px; transition: none; color: inherit; }
+h1 a:visited, h2 a:visited, h3 a:visited, h4 a:visited, h5 a:visited, h6 a:visited { color: initial; }
+h1 a:focus, h2 a:focus, h3 a:focus, h4 a:focus, h5 a:focus, h6 a:focus { color: initial; }
+h1 a:hover, h2 a:hover, h3 a:hover, h4 a:hover, h5 a:hover, h6 a:hover { color: initial; }
+h1 a:active, h2 a:active, h3 a:active, h4 a:active, h5 a:active, h6 a:active { color: initial; }
+h1 a:hover, h2 a:hover, h3 a:hover, h4 a:hover, h5 a:hover, h6 a:hover { border-bottom-width: 0px; }
+h1 a:active, h2 a:active, h3 a:active, h4 a:active, h5 a:active, h6 a:active { background-color: transparent; }
+h1 a:visited, h2 a:visited, h3 a:visited, h4 a:visited, h5 a:visited, h6 a:visited { color: inherit; }
+h1 a:focus, h2 a:focus, h3 a:focus, h4 a:focus, h5 a:focus, h6 a:focus { color: inherit; }
+h1 a:hover, h2 a:hover, h3 a:hover, h4 a:hover, h5 a:hover, h6 a:hover { color: inherit; }
+h1 a:active, h2 a:active, h3 a:active, h4 a:active, h5 a:active, h6 a:active { color: inherit; }
+a[href^="mailto"]::after { content: none !important; }
+@media print {
+a { border-bottom-width: medium; border-bottom-style: none; border-bottom-color: currentcolor; }
+a[href]::after { margin-right: 0px; margin-left: 0px; padding-right: 0px; overflow-wrap: break-word; }
+}
+em, i { font-style: italic; line-height: inherit; }
+strong, b { font-weight: bold; line-height: inherit; }
+small { font-size: 60%; line-height: inherit; }
+h1 small, h2 small, h3 small, h4 small, h5 small { color: rgb(119, 119, 119); }
+blockquote { line-height: 20px; color: rgb(119, 119, 119); margin: 0px 0px 18px; padding: 9px 20px 0px 19px; border-left: 1px solid rgb(230, 230, 230); }
+blockquote p { line-height: 20px; color: rgb(119, 119, 119); }
+blockquote cite { display: block; font-size: 12px; color: rgb(76, 76, 76); }
+blockquote cite::before { content: "— "; }
+blockquote cite a { color: rgb(76, 76, 76); }
+blockquote cite a:visited { color: rgb(76, 76, 76); }
+hr { border-style: solid; border-color: rgb(179, 179, 179); border-image: none; border-width: 1px 0px 0px; clear: both; margin: 12px 0px 18px; height: 0px; }
+abbr, acronym { text-transform: uppercase; font-size: 90%; color: rgb(34, 34, 34); border-bottom: 1px solid rgb(230, 230, 230); cursor: help; }
+abbr { text-transform: none; }
+sup, sub { font-size: 75%; position: relative; top: -4px; }
+sub { top: 4px; }
+@media only screen and (max-width: 799px) {
+h1 { font-size: 26px; }
+}
+@media print {
+*, ::before, ::after { background: transparent !important; color: rgb(0, 0, 0) !important; box-shadow: none !important; text-shadow: none !important; }
+a, a:visited { text-decoration: underline; }
+a[href]::after { content: " (" attr(href) ")"; }
+abbr[title]::after { content: " (" attr(title) ")"; }
+pre { white-space: pre-wrap !important; }
+pre, blockquote { border: 1px solid rgb(153, 153, 153); break-inside: avoid; }
+thead { display: table-header-group; }
+tr, img { break-inside: avoid; }
+p, h2, h3 { orphans: 3; widows: 3; }
+h2, h3 { break-after: avoid; }
+}
+img, object, embed, video { max-width: 100%; height: auto; }
