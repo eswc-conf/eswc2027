@@ -43,7 +43,7 @@ All deadlines are **23:59 Anywhere on Earth (UTC-12)**.
 - Abstracts must be submitted in advance of full papers.
 - Submissions must:
     - Be written in **English**
-    - Not exceed **15 pages**, excluding references
+    - Not exceed **15 pages**, excluding references, acknowledgements, Generative AI statement, and supplementary material statement
     - Be formatted in **PDF** or **HTML** using the [LNCS format](https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines)
     - HTML submissions must follow the [HTML submission guide](/guidelines/html-submission/)
 - Review process:

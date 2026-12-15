@@ -67,7 +67,7 @@ All deadlines are 23:59 anywhere on earth (UTC-12).
 * ESWC will not accept work that is under review or has already been published or accepted for publication in a journal, in another conference, or in another ESWC track. A pre-print of the article may be made publicly available by the authors in a preprint server such as Arxiv.org.
 * Authors of papers must pre-submit an abstract by the abstract deadline.
 * The proceedings of this conference will be published in Springer’s Lecture Notes in Computer Science series. The preprints of the accepted papers will be available openly.
-* Papers must not exceed 15 pages (plus unlimited references) and be in English. Annexes will be considered to count towards the page limit.
+* Papers must not exceed 15 pages (excluding references, acknowledgements, Generative AI statement, and supplementary material statement) and be in English. Annexes will be considered to count towards the page limit.
 * The review process for the In-Use track will be single anonymous (i.e., reviewers remain anonymous, while the authors’ identity is visible to the reviewers). Hence, submissions to the In-Use track should not be anonymized.
 * Submissions must be either in PDF or in HTML, formatted in the style of the Springer Publications format for **Lecture Notes in Computer Science (LNCS)**. For details on the LNCS style, see Springer’s Author Instructions. For HTML submission guidance, see [the HTML submission guide](/guidelines/html-submission/).
 * Authors will have the opportunity to submit a rebuttal to the reviews to clarify questions posed by program committee members.

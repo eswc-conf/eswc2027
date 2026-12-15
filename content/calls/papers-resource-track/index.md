@@ -88,7 +88,7 @@ We welcome papers on well-established as well as emerging **publicly available**
 
 * ESWC will **not accept work that is under review or has already been published** in or accepted for publication in a journal, another conference, or another ESWC track.
 * **Abstracts** need to be pre-submitted, followed by a timely submission of the full work.
-* Papers must **not exceed 15 pages** (with an unlimited number of extra pages for the references) and should be written in English.
+* Papers must **not exceed 15 pages** (excluding references, acknowledgements, Generative AI statement, and supplementary material statement) and should be written in English.
 * The Resources Track follows a **single anonymous** reviewing process; that is, reviewers remain anonymous, whereas authors are not anonymous.
 * Authors will have the opportunity to submit a **rebuttal** to the reviews to clarify questions posed by program committee members.
 * At least **one author per contribution must register** for the conference for presentation.
