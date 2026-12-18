@@ -1,6 +1,5 @@
 ---
 title: "Call for Ph.D. Symposium"
-
 ---
 
 The ESWC 2027 Ph.D. Symposium is a forum for Ph.D. students working in all areas of Semantic Web and Knowledge Graph research to present their work, meet with peers and experienced researchers, receive feedback, and learn from each other’s experiences. It aims at supporting Ph.D. students to develop the skills required to conduct and promote their research, and providing them with an opportunity to attend one of the most important conferences in the Semantic Web area.
@@ -17,6 +16,8 @@ during the ESWC poster session.
 4. **Ask questions and discuss**: Besides the presentations, discussions and a Ph.D.
 mentoring lunch will be used to exchange ideas and ask questions about all aspects
 of the Ph.D. and research career in general.
+
+**The Ph.D. Symposium is an in-person event: online or remote participation and presentations are not supported.**
 
 Submissions will be divided into two different categories depending on the
 advancement into the Ph.D.:
@@ -77,8 +78,10 @@ to get informed feedback.
 
 - All submissions must be single-author submissions. The Ph.D. advisor(s) and other
 contributors should be included only in the acknowledgements section.
-- Authors of the accepted papers must register and present their work at the Ph.D.
+- Authors of the accepted papers must register and present their work **in person** at the Ph.D.
 Symposium. The author can also present a poster at the ESWC poster session.
+- By submitting a paper, the author agrees to join the Ph.D. Symposium program
+committee and review 2 papers submitted by fellow Ph.D. students.
 - Authors will have neither achieved their Ph.D. degree nor officially submitted their
 thesis at the time of submission to the Ph.D. Symposium.
 - Ph.D. Symposium submissions are not regular research papers; please follow the
